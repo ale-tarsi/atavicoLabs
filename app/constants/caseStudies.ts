@@ -84,7 +84,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     content: {
       it: {
         title: 'NILM per la domotica',
-        label: 'Cliente · IoT ed energia',
+        label: 'Progetto · IoT ed energia',
         summary:
           'Software con integrazione NILM (Non-Intrusive Load Monitoring) su un parco installato di impianti domotici residenziali.',
         role: 'Sviluppo software',
@@ -105,7 +105,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       en: {
         title: 'NILM for home automation',
-        label: 'Client · IoT and energy',
+        label: 'Project · IoT and energy',
         summary:
           'Software integrating NILM (Non-Intrusive Load Monitoring) across an installed base of residential home-automation systems.',
         role: 'Software development',
@@ -132,7 +132,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     content: {
       it: {
         title: 'Hubwater — Backoffice e report',
-        label: 'Cliente · Backoffice e IoT',
+        label: 'Progetto · Backoffice e IoT',
         summary:
           'Backoffice Laravel per la gestione di erogatori d’acqua IoT e la reportistica di sostenibilità.',
         role: 'Sviluppo full-stack e infrastruttura',
@@ -156,7 +156,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       en: {
         title: 'Hubwater — Backoffice and reporting',
-        label: 'Client · Backoffice and IoT',
+        label: 'Project · Backoffice and IoT',
         summary:
           'Laravel backoffice for managing IoT water dispensers and producing sustainability reports.',
         role: 'Full-stack development and infrastructure',
@@ -186,7 +186,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     content: {
       it: {
         title: 'Codfood.it — Sito B2B',
-        label: 'Cliente · Web',
+        label: 'Progetto · Web',
         summary:
           'Sito aziendale in Next.js per un grossista di baccalà, con un’estensione e-commerce B2B in fase di analisi.',
         role: 'Sviluppo web',
@@ -203,7 +203,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       en: {
         title: 'Codfood.it — B2B website',
-        label: 'Client · Web',
+        label: 'Project · Web',
         summary:
           'Next.js company website for a cod wholesaler, with a B2B e-commerce extension under evaluation.',
         role: 'Web development',
