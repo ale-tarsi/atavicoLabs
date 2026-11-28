@@ -128,19 +128,19 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     slug: 'hubwater',
-    stack: ['Laravel 11', 'Filament', 'MariaDB', 'MongoDB', 'Redis', 'AWS', 'Puppeteer'],
+    stack: ['Laravel 11', 'Filament', 'MariaDB', 'MongoDB', 'Redis', 'AWS'],
     content: {
       it: {
-        title: 'Hubwater — Backoffice e report',
-        label: 'Progetto · Backoffice e IoT',
+        title: 'Hubwater — Analisi del backoffice e dei report',
+        label: 'Analisi · Backoffice e IoT',
         summary:
-          'Backoffice Laravel per la gestione di erogatori d’acqua IoT e la reportistica di sostenibilità.',
-        role: 'Sviluppo full-stack e infrastruttura',
-        status: 'Progetto realizzato',
+          'Analisi del backoffice per erogatori d’acqua IoT e della generazione dei report di sostenibilità, con demo e proposta tecnica.',
+        role: 'Analisi dei sistemi e proposta tecnica',
+        status: 'Analisi e demo presentate, proposta in valutazione',
         challenge:
           'Il sistema di generazione dei report, ereditato da un team precedente, era fermo da mesi: dati a zero, code di lavoro instabili e nessun ambiente di staging per testare le correzioni.',
         solution:
-          'Ricostruzione della generazione dei report: nuovi template PDF multi-pagina con suddivisione mensile dinamica, selezione flessibile del periodo in Filament, correzione di query e aggregazioni, risoluzione dei problemi di code. Creato un ambiente di staging su AWS EC2.',
+          'Analisi del codice e dell’infrastruttura per individuare le cause del blocco, con una demo della generazione dei report e una proposta di intervento: template PDF con selezione libera del periodo, correzione di query e code, ambiente di staging.',
         flow: [
           'Dati degli erogatori',
           'Aggregazione per periodo',
@@ -148,23 +148,22 @@ export const CASE_STUDIES: CaseStudy[] = [
           'Invio automatico al cliente',
         ],
         outcome: [
-          'Generazione dei report ripristinata dopo mesi di inattività.',
-          'Template multi-pagina con selezione libera del periodo.',
-          'Ambiente di staging per testare prima del rilascio.',
-          'Firma cliente e invio automatico del report via email.',
+          'Cause del blocco dei report individuate.',
+          'Demo presentata al cliente.',
+          'Proposta tecnica in valutazione.',
         ],
       },
       en: {
-        title: 'Hubwater — Backoffice and reporting',
-        label: 'Project · Backoffice and IoT',
+        title: 'Hubwater — Backoffice and reporting analysis',
+        label: 'Analysis · Backoffice and IoT',
         summary:
-          'Laravel backoffice for managing IoT water dispensers and producing sustainability reports.',
-        role: 'Full-stack development and infrastructure',
-        status: 'Project delivered',
+          'Analysis of a backoffice for IoT water dispensers and of its sustainability report generation, with a demo and a technical proposal.',
+        role: 'Systems analysis and technical proposal',
+        status: 'Analysis and demo presented, proposal under review',
         challenge:
           'The report generation system, inherited from a previous team, had been down for months: zero-value data, unstable job queues and no staging environment to test fixes.',
         solution:
-          'Rebuilt report generation: new multi-page PDF templates with dynamic monthly chunking, flexible period selection in Filament, fixed queries and aggregations, resolved queue issues. Set up a staging environment on AWS EC2.',
+          'Code and infrastructure analysis to find the causes of the outage, with a demo of report generation and a proposed plan: PDF templates with free period selection, query and queue fixes, a staging environment.',
         flow: [
           'Dispenser data',
           'Aggregation by period',
@@ -172,10 +171,9 @@ export const CASE_STUDIES: CaseStudy[] = [
           'Automatic delivery to the client',
         ],
         outcome: [
-          'Report generation restored after months of downtime.',
-          'Multi-page templates with free period selection.',
-          'Staging environment to test before release.',
-          'Client signature and automatic report delivery by email.',
+          'Causes of the report outage identified.',
+          'Demo presented to the client.',
+          'Technical proposal under review.',
         ],
       },
     },
