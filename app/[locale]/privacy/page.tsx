@@ -43,8 +43,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
                 </h2>
                 <p>
                   {isIt
-                    ? 'AtavicoLabs — digital product studio. Per qualsiasi questione relativa ai dati personali, scrivere a:'
-                    : 'AtavicoLabs — digital product studio. For any question related to personal data, write to:'}
+                    ? 'Alessandro Tarsi, titolare di AtavicoLabs — digital product studio, Mondolfo (PU), Italia. Per qualsiasi questione relativa ai dati personali, scrivere a:'
+                    : 'Alessandro Tarsi, owner of AtavicoLabs — digital product studio, Mondolfo (PU), Italy. For any question related to personal data, write to:'}
                   {' '}
                   <a href="mailto:contact@atavicolabs.com" className="text-oliva hover:underline">
                     contact@atavicolabs.com
@@ -106,7 +106,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
               </section>
 
               <p className="text-[13px] text-grigio/50">
-                {isIt ? 'Ultimo aggiornamento: marzo 2026' : 'Last updated: March 2026'}
+                {isIt ? 'Ultimo aggiornamento: novembre 2026' : 'Last updated: November 2026'}
               </p>
             </div>
 

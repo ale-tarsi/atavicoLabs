@@ -26,25 +26,25 @@ export interface CaseStudy {
 export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: 'hostid-web',
-    stack: ['Gemini API', 'XML', 'Alloggiati Web', 'Ross Mille'],
+    stack: ['Gemini API', 'XML', 'Alloggiati Web', 'Ross 1000'],
     content: {
       it: {
         title: 'Hostid Web',
         label: 'Prodotto · Hospitality',
         summary:
-          'Pre-check-in online per strutture ricettive, con invio automatico dei dati ad Alloggiati Web e Ross Mille.',
+          'Pre-check-in online per strutture ricettive, con invio automatico dei dati ad Alloggiati Web e Ross 1000.',
         role: 'Prodotto, design e sviluppo',
         status: 'Usato in due strutture, ora in pausa',
         challenge:
           'Registrare gli ospiti e comunicare le presenze è un adempimento obbligatorio e ripetitivo: raccolta dei documenti, trascrizione dei dati, invio ai portali. Per una piccola struttura è tempo sottratto all’accoglienza e una fonte di errori.',
         solution:
-          'L’host crea un soggiorno e invia un link di pre-check-in. L’ospite carica i documenti, letti automaticamente con l’API Gemini. I dati verificati vengono inviati ad Alloggiati Web e a Ross Mille. Per la Regione Marche il tracciato XML è stato implementato a partire dalle specifiche ufficiali ottenute dall’ente regionale.',
+          'L’host crea un soggiorno e invia un link di pre-check-in. L’ospite carica i documenti, letti automaticamente con l’API Gemini. I dati verificati vengono inviati ad Alloggiati Web e a Ross 1000. Per la Regione Marche il tracciato XML è stato implementato a partire dalle specifiche ufficiali ottenute dall’ente regionale.',
         flow: [
           'Link di pre-check-in',
           'Caricamento documenti',
           'Lettura con AI',
           'Verifica dei dati',
-          'Invio ad Alloggiati Web e Ross Mille',
+          'Invio ad Alloggiati Web e Ross 1000',
         ],
         outcome: [
           'Usato in condizioni reali in due strutture ricettive; al momento in pausa.',
@@ -56,19 +56,19 @@ export const CASE_STUDIES: CaseStudy[] = [
         title: 'Hostid Web',
         label: 'Product · Hospitality',
         summary:
-          'Online pre-check-in for accommodation providers, with automatic submission of guest data to Alloggiati Web and Ross Mille.',
+          'Online pre-check-in for accommodation providers, with automatic submission of guest data to Alloggiati Web and Ross 1000.',
         role: 'Product, design and development',
         status: 'Used at two properties, now paused',
         challenge:
           'Registering guests and reporting arrivals is a mandatory, repetitive task: collecting documents, retyping data, submitting to the portals. For a small property it takes time away from hosting and introduces errors.',
         solution:
-          'The host creates a stay and sends a pre-check-in link. The guest uploads their documents, which are read automatically with the Gemini API. Verified data is submitted to Alloggiati Web and Ross Mille. For the Marche region, the XML format was implemented from the official specifications obtained from the regional body.',
+          'The host creates a stay and sends a pre-check-in link. The guest uploads their documents, which are read automatically with the Gemini API. Verified data is submitted to Alloggiati Web and Ross 1000. For the Marche region, the XML format was implemented from the official specifications obtained from the regional body.',
         flow: [
           'Pre-check-in link',
           'Document upload',
           'AI reading',
           'Data verification',
-          'Submission to Alloggiati Web and Ross Mille',
+          'Submission to Alloggiati Web and Ross 1000',
         ],
         outcome: [
           'Used in real conditions at two accommodation properties; currently paused.',
@@ -88,7 +88,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Software con integrazione NILM (Non-Intrusive Load Monitoring) su un parco installato di impianti domotici residenziali.',
         role: 'Sviluppo software',
-        status: 'Collaborazione conclusa',
+        status: 'Progetto concluso',
         challenge:
           'Portare il monitoraggio non intrusivo dei carichi su impianti domotici reali, già installati presso utenze residenziali.',
         solution:
@@ -109,7 +109,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Software integrating NILM (Non-Intrusive Load Monitoring) across an installed base of residential home-automation systems.',
         role: 'Software development',
-        status: 'Engagement completed',
+        status: 'Project completed',
         challenge:
           'Bringing non-intrusive load monitoring to real home-automation systems already installed in residential homes.',
         solution:
