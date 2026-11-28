@@ -47,7 +47,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           'Invio ad Alloggiati Web e Ross 1000',
         ],
         outcome: [
-          'Usato in condizioni reali in due strutture ricettive; al momento in pausa.',
+          'Usato in condizioni reali in due strutture ricettive di famiglia, nella stagione estiva.',
           'Dati inviati ai portali senza trascrizione manuale.',
           'Tracciato regionale implementato dalle specifiche ufficiali dell’ente.',
         ],
@@ -71,7 +71,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           'Submission to Alloggiati Web and Ross 1000',
         ],
         outcome: [
-          'Used in real conditions at two accommodation properties; currently paused.',
+          'Used in real conditions at two family-run accommodation properties, seasonally.',
           'Data submitted to the portals without manual retyping.',
           'Regional format implemented from the body’s official specifications.',
         ],
@@ -80,48 +80,50 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     slug: 'nilm-domotica',
-    stack: ['NILM', 'IoT', 'Domotica'],
+    stack: ['Python', 'Machine learning', 'NILM', 'IoT'],
     content: {
       it: {
         title: 'NILM per la domotica',
         label: 'Progetto · IoT ed energia',
         summary:
-          'Software con integrazione NILM (Non-Intrusive Load Monitoring) su un parco installato di impianti domotici residenziali.',
-        role: 'Sviluppo software',
+          'Modello di machine learning per il NILM (Non-Intrusive Load Monitoring), sviluppato in un progetto con Engineering e poi applicato su impianti domotici reali.',
+        role: 'Machine learning e sviluppo software',
         status: 'Progetto concluso',
         challenge:
-          'Portare il monitoraggio non intrusivo dei carichi su impianti domotici reali, già installati presso utenze residenziali.',
+          'Stimare il consumo dei singoli elettrodomestici partendo da un’unica misura del consumo totale, senza installare sensori aggiuntivi.',
         solution:
-          'Sviluppo del software di integrazione NILM all’interno della piattaforma di un’azienda di domotica.',
+          'Modello supervisionato sviluppato nel percorso 42 in un progetto con Engineering, poi ripreso e applicato su dati reali di impianti domotici residenziali in un’azienda IoT.',
         flow: [
           'Consumo aggregato',
-          'Algoritmo NILM',
+          'Modello NILM',
           'Integrazione nel software',
           'Impianti residenziali',
         ],
         outcome: [
-          'Software di integrazione NILM in produzione su un parco installato di impianti residenziali.',
+          'Modello NILM sviluppato e documentato nel progetto con Engineering.',
+          'Approccio applicato su dati reali di impianti domotici residenziali.',
         ],
       },
       en: {
         title: 'NILM for home automation',
         label: 'Project · IoT and energy',
         summary:
-          'Software integrating NILM (Non-Intrusive Load Monitoring) across an installed base of residential home-automation systems.',
-        role: 'Software development',
+          'Machine learning model for NILM (Non-Intrusive Load Monitoring), developed in a project with Engineering and then applied to real home-automation systems.',
+        role: 'Machine learning and software development',
         status: 'Project completed',
         challenge:
-          'Bringing non-intrusive load monitoring to real home-automation systems already installed in residential homes.',
+          'Estimating the consumption of individual appliances from a single reading of total consumption, without installing extra sensors.',
         solution:
-          'Developed the NILM integration software within a home-automation company’s platform.',
+          'Supervised model developed in the 42 programme in a project with Engineering, then carried forward and applied to real data from residential home-automation systems at an IoT company.',
         flow: [
           'Aggregate consumption',
-          'NILM algorithm',
+          'NILM model',
           'Software integration',
           'Residential systems',
         ],
         outcome: [
-          'NILM integration software in production across an installed base of residential systems.',
+          'NILM model developed and documented in the project with Engineering.',
+          'Approach applied to real data from residential home-automation systems.',
         ],
       },
     },
