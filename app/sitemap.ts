@@ -7,7 +7,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'hostid-web',
     'nilm-domotica',
     'hubwater',
-    'codfood',
   ];
   
   const homepages: MetadataRoute.Sitemap = [

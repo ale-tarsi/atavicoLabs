@@ -90,7 +90,7 @@
       "title": "We start from your process",
       "description": "First we understand how the manual work runs today. Then we decide together whether and what is worth automating.",
       "analysis": {
-        "title": "Workflow analysis",
+        "title": "Free workflow analysis",
         "example": "See an example analysis",
         "tagline": "We find where manual work costs time and errors, and what to automate first.",
         "bullets": [
@@ -108,7 +108,7 @@
           "Documentation and handover to your team"
         ]
       },
-      "support": "After release you can rely on us for monitoring and small changes over time.",
+      "support": "After release you can switch to a monthly support plan: monitoring and small changes over time.",
       "cta": "Book a 30-minute call"
     }
   },
@@ -553,7 +553,8 @@
         "processingDescription": "We're generating your AI analysis. The full report will be ready shortly — refresh this page in a few seconds.",
         "previewLabel": "Free preview",
         "issuesFound": "issues found — details available after unlock"
-      }
+      },
+      "issuesFoundFree": "issues found"
     }
   },
   "toolsLogin": {

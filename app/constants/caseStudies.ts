@@ -34,7 +34,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Pre-check-in online per strutture ricettive, con invio automatico dei dati ad Alloggiati Web e Ross 1000.',
         role: 'Prodotto, design e sviluppo',
-        status: 'Usato in due strutture, ora in pausa',
+        status: 'In uso stagionale in due strutture di famiglia',
         challenge:
           'Registrare gli ospiti e comunicare le presenze è un adempimento obbligatorio e ripetitivo: raccolta dei documenti, trascrizione dei dati, invio ai portali. Per una piccola struttura è tempo sottratto all’accoglienza e una fonte di errori.',
         solution:
@@ -58,7 +58,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Online pre-check-in for accommodation providers, with automatic submission of guest data to Alloggiati Web and Ross 1000.',
         role: 'Product, design and development',
-        status: 'Used at two properties, now paused',
+        status: 'In seasonal use at two family-run properties',
         challenge:
           'Registering guests and reporting arrivals is a mandatory, repetitive task: collecting documents, retyping data, submitting to the portals. For a small property it takes time away from hosting and introduces errors.',
         solution:
@@ -136,7 +136,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Backoffice Laravel per la gestione di erogatori d’acqua IoT e la reportistica di sostenibilità.',
         role: 'Sviluppo full-stack e infrastruttura',
-        status: 'Collaborazione attiva',
+        status: 'Progetto realizzato',
         challenge:
           'Il sistema di generazione dei report, ereditato da un team precedente, era fermo da mesi: dati a zero, code di lavoro instabili e nessun ambiente di staging per testare le correzioni.',
         solution:
@@ -160,7 +160,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         summary:
           'Laravel backoffice for managing IoT water dispensers and producing sustainability reports.',
         role: 'Full-stack development and infrastructure',
-        status: 'Active engagement',
+        status: 'Project delivered',
         challenge:
           'The report generation system, inherited from a previous team, had been down for months: zero-value data, unstable job queues and no staging environment to test fixes.',
         solution:
@@ -176,46 +176,6 @@ export const CASE_STUDIES: CaseStudy[] = [
           'Multi-page templates with free period selection.',
           'Staging environment to test before release.',
           'Client signature and automatic report delivery by email.',
-        ],
-      },
-    },
-  },
-  {
-    slug: 'codfood',
-    stack: ['Next.js'],
-    content: {
-      it: {
-        title: 'Codfood.it — Sito B2B',
-        label: 'Progetto · Web',
-        summary:
-          'Sito aziendale in Next.js per un grossista di baccalà, con un’estensione e-commerce B2B in fase di analisi.',
-        role: 'Sviluppo web',
-        status: 'Online',
-        challenge:
-          'Presentare online un grossista B2B con un sito veloce e curato, in grado di evolvere verso la vendita online.',
-        solution:
-          'Sito sviluppato in Next.js. In corso l’analisi dei requisiti per un’estensione e-commerce B2B.',
-        flow: ['Catalogo e contenuti', 'Sito Next.js', 'Richiesta del cliente', 'E-commerce B2B (in analisi)'],
-        outcome: [
-          'Sito B2B online sviluppato in Next.js.',
-          'Estensione e-commerce B2B in fase di analisi.',
-        ],
-      },
-      en: {
-        title: 'Codfood.it — B2B website',
-        label: 'Project · Web',
-        summary:
-          'Next.js company website for a cod wholesaler, with a B2B e-commerce extension under evaluation.',
-        role: 'Web development',
-        status: 'Live',
-        challenge:
-          'Presenting a B2B wholesaler online with a fast, polished website that can grow into online sales.',
-        solution:
-          'Website built with Next.js. Requirements for a B2B e-commerce extension are being scoped.',
-        flow: ['Catalogue and content', 'Next.js website', 'Customer enquiry', 'B2B e-commerce (scoping)'],
-        outcome: [
-          'B2B website live, built with Next.js.',
-          'B2B e-commerce extension under evaluation.',
         ],
       },
     },

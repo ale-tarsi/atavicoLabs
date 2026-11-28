@@ -90,7 +90,7 @@
       "title": "Si parte dal tuo processo",
       "description": "Prima capiamo come funziona oggi il lavoro manuale. Poi decidiamo insieme se e cosa conviene automatizzare.",
       "analysis": {
-        "title": "Analisi del flusso",
+        "title": "Analisi gratuita del flusso",
         "example": "Guarda un esempio di analisi",
         "tagline": "Capiamo dove il lavoro manuale costa tempo ed errori, e cosa conviene automatizzare per primo.",
         "bullets": [
@@ -108,7 +108,7 @@
           "Documentazione e passaggio di consegne al tuo team"
         ]
       },
-      "support": "Dopo il rilascio puoi affidarci monitoraggio e piccole modifiche nel tempo.",
+      "support": "Dopo il rilascio puoi attivare l'assistenza a canone: monitoraggio e piccole modifiche nel tempo.",
       "cta": "Prenota una call di 30 minuti"
     }
   },
@@ -553,7 +553,8 @@
         "processingDescription": "Stiamo elaborando la tua analisi AI. Il report completo sarà pronto a breve — aggiorna la pagina tra qualche secondo.",
         "previewLabel": "Anteprima gratuita",
         "issuesFound": "problemi rilevati — dettagli disponibili dopo lo sblocco"
-      }
+      },
+      "issuesFoundFree": "problemi rilevati"
     }
   },
   "toolsLogin": {

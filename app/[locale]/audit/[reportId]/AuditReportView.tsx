@@ -17,6 +17,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import type { AuditReport, AuditIssue } from '@/types/audit';
+import { FEATURES } from '@/app/constants/features';
 
 const GRADE_COLORS: Record<string, string> = {
   A: 'text-green-400 border-green-400/30 bg-green-400/10',
@@ -400,7 +401,7 @@ export default function AuditReportView({
         </section>
 
         {/* ── UNLOCK BANNER (preview mode only) ──────────────────── */}
-        {!isUnlocked && !showProcessingBanner && (
+        {FEATURES.AUDIT_PAYWALL_ENABLED && !isUnlocked && !showProcessingBanner && (
           <UnlockBanner reportId={report.id} locale={locale} t={t} />
         )}
 
@@ -421,12 +422,16 @@ export default function AuditReportView({
             <div className="space-y-4">
               {/* Show count label */}
               <p className="text-body-sm text-text-muted">
-                {ps.topIssues.length} {t('report.unlock.issuesFound')}
+                {ps.topIssues.length} {FEATURES.AUDIT_PAYWALL_ENABLED ? t('report.unlock.issuesFound') : t('report.issuesFoundFree')}
               </p>
               {/* Render blurred placeholders equal to detected issues count */}
-              {ps.topIssues.map((_, i) => (
-                <BlurredIssueCard key={i} t={t} />
-              ))}
+              {FEATURES.AUDIT_PAYWALL_ENABLED
+                ? ps.topIssues.map((_, i) => <BlurredIssueCard key={i} t={t} />)
+                : ps.topIssues.map((issue) => (
+                    <div key={issue.id} className="rounded-xl border border-border-subtle bg-bg-secondary p-4">
+                      <p className="text-body text-text-primary">{issue.title}</p>
+                    </div>
+                  ))}
             </div>
           )}
         </section>

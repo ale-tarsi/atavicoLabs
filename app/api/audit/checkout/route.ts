@@ -1,10 +1,14 @@
 import { NextResponse } from 'next/server';
 import Stripe from 'stripe';
 import { getReport, updateReport } from '@/lib/store';
+import { FEATURES } from '@/app/constants/features';
 
 const getStripe = () => new Stripe(process.env.STRIPE_SECRET_KEY!);
 
 export async function POST(request: Request) {
+  if (!FEATURES.AUDIT_PAYWALL_ENABLED) {
+    return NextResponse.json({ error: 'Not available' }, { status: 404 });
+  }
   let body: { reportId?: string; locale?: string };
   try {
     body = await request.json();
